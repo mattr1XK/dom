@@ -184,6 +184,9 @@
         <mxCell id="9D03jSImefbm5OaW0sSQ-24" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Ip_Camera_128x128.png;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="30" width="30" x="1770" y="820" as="geometry" />
         </mxCell>
+        <mxCell id="9D03jSImefbm5OaW0sSQ-25" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;shape=mxgraph.floorplan.table;labelPerimeter=1;rotation=90;direction=south;" value="" vertex="1">
+          <mxGeometry height="260" width="60" x="2010" y="390" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
